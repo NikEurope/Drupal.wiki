@@ -6,6 +6,10 @@ Drupal Site https://www.drupal.org/
 
 Drupal Doc https://www.drupal.org/documentation
 
+INFO:
+https://kgaut.net/journal.html
+http://drupal-addict.com/
+https://happyculture.coop/blog
 
 
 
